@@ -1,0 +1,6 @@
+teamId,members,animalCategories,skills,equipment,maxSimultaneousIncidents,availability,area
+T01,"Nimal Perera (M01, Leader, +94771234567)|Sanduni Fernando (M02, Handler)",BIRD,bird handling|capture and restraint,protective gloves|net|transport crate,2,available,Colombo
+T02,"Kasun Jayawardena (M03, Leader, +94772345678)|Dilani Rathnayake (M04, Vet)",MAMMAL,mammal handling|first aid,protective gloves|animal carrier|first aid kit,2,available,Kandy
+T03,"Ruwan Silva (M05, Handler)|Tharushi Gunasekara (M06, Driver)",REPTILE,reptile handling,protective gloves|torch,2,unavailable,Hambantota
+T04,"Amara Wijesinghe (M07, Leader)|Ishara Peris (M08, Driver)",BIRD|MAMMAL|REPTILE,bird handling|mammal handling|reptile handling|capture and restraint|first aid,protective gloves|net|animal carrier|transport crate|first aid kit|torch,3,available,Galle
+T05,"Chathura Bandara (M09, Trainee)",BIRD|MAMMAL,bird handling,protective gloves,1,unavailable,Kandy
