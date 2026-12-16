@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="RunAllTests" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="cm2601.RunAllTests" />
+    <module name="urban-wildlife-rescue" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
